@@ -1,2 +1,1 @@
-"Halo, ini catatan pertama belajar git." 
-"Catatan ke-2, belajar git." 
+"halo, salam dari branch master!" 
